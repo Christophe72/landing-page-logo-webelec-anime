@@ -1,0 +1,34 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+/* On retire le background des thèmes pour laisser le canvas visible */
+.dark {
+  /* background: #0A0F1F; */
+  color: white;
+}
+.light {
+  /* background: #F4F8FF; */
+  color: black;
+}
+
+@keyframes electric-line {
+  0% { stroke-dashoffset: 200; }
+  50% { stroke-dashoffset: 0; }
+  100% { stroke-dashoffset: -200; }
+}
+@keyframes glow {
+  0% { opacity: 0.1; }
+  50% { opacity: 0.45; }
+  100% { opacity: 0.1; }
+}
+
+.animate-electric {
+  stroke-dasharray: 200;
+  animation: electric-line 3s ease-in-out infinite;
+}
+.animate-glow {
+  animation: glow 5s ease-in-out infinite;
+}
