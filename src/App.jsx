@@ -31,13 +31,17 @@ export default function App() {
         <WebElecLogo theme={theme} />
         <h1
           style={{
-            marginTop: "20px",
-            fontSize: "48px",
-            fontWeight: "700",
-            letterSpacing: "1px",
-            color: "#3BA4FF",
-            textShadow: "0 0 12px rgba(59,164,255,0.5)",
-            transition: "0.3s ease"
+             marginTop: "20px",
+              fontSize: "50px",
+              fontWeight: "700",
+              background: theme === "dark"
+                ? "linear-gradient(90deg, #5BC0FF, #3BA4FF, #7ED6FF)"
+                : "linear-gradient(90deg, #004E9A, #007BDC, #0099FF)",
+              WebkitBackgroundClip: "text",
+              color: "transparent",
+              letterSpacing: "1.5px",
+              textShadow: "0 0 8px rgba(0,0,0,0.25)",
+              transition: "0.3s ease"
           }}
         >
           WebElec – Landing React
@@ -49,7 +53,7 @@ export default function App() {
             marginTop: "10px"
           }}
         >
-          Version canvas + logo animé
+          {/* Version canvas + logo animé */}
         </p>
       </div>
     </div>

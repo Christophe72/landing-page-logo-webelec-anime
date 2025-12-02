@@ -5,7 +5,7 @@ export default function WebElecLogo({ theme }) {
   const glow = theme === "dark" ? "rgba(59,164,255,0.2)" : "rgba(0,104,201,0.2)";
 
   return (
-    <div style={{ position: "relative", width: "130px", height: "130px" }}>
+    <div style={{ position: "relative", width: "180px", height: "180px" }}>
       <svg viewBox="0 0 200 200" fill="none" strokeWidth="8"
         style={{ width: "100%", height: "100%" }}>
         <circle
